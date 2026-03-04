@@ -8,6 +8,13 @@
 
 // let votingAge = /* Your code here */;
 
+const votingAge = 18;
+
+if(votingAge >=18){
+  console.log("you can vote!")
+}else{
+  console.log("you can not vote !")
+}
 
 /*🏋️‍♂️ Task 2: Variable Value Swap 🔄 */
 
@@ -16,7 +23,17 @@
 // 3. Log the new value of the first variable to the console.
 
 // let variableOne = /* Your code here */;
+let firstVariable = 2;
 // let variableTwo = /* Your code here */;
+let secondVariable = 0;
+
+if(firstVariable && !secondVariable){
+  firstVariable = 2; 
+}else{
+  firstVariable = 0;
+}
+
+console.log(firstVariable)
 
 
 /*🏋️‍♂️ Task 3: Favorite Number Checker 🔢 */
@@ -26,6 +43,15 @@
 // 3. Log the result with a message, e.g., "My favorite number is greater than 10."
 
 // let favoriteNumber = /* Your code here */;
+
+let favoriteNumber = 7;
+
+switch (true){
+  case favoriteNumber <= 10 : 
+    console.log( "My favorite number is less than 10")
+  break;
+  default: console.log("try again");
+}
 
 
 /*🏋️‍♂️ Task 4: Mood Checker 😊😢 */
@@ -38,6 +64,16 @@
 
 // let mood = prompt("How are you feeling today?");
 
+let mood = prompt("How are you feeling today?");
+
+switch(mood){
+   case "happy": console.log("Yay me too!");
+   break;
+   case "sad": console.log("Aw, cheerup!")
+   break;
+   default: console.log("So moody!")
+ }
+
 
 /*🏋️‍♂️ Task 5: Odd or Even Checker 🔍 */
 
@@ -47,6 +83,12 @@
 
 // let num = /* Your code here */;
 
+let num = 15;
+
+/////ternary
+
+num % 2 === 0 ? console.log(`${num} is even number`) : console.log(`${num} is
+odd number`);
 
 /*🚀 FIZZBUZZ 🚀 */
 
